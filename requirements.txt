@@ -1,0 +1,12 @@
+# Dépendances du mini-projet CIFAR-10 (projet.ipynb).
+# Bornes minimales : tensorflow >= 2.16 garantit Keras 3, requis par le notebook
+# (layers.Resizing / Rescaling(offset=...), sauvegarde au format .keras).
+# Sous Python 3.13, il faut tensorflow >= 2.19.
+tensorflow>=2.16
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+scikit-learn>=1.4
+
+# Pour ouvrir le notebook
+notebook>=7.0
