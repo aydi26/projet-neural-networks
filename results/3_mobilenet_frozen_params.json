@@ -1,0 +1,9 @@
+{
+  "name": "3_mobilenet_frozen",
+  "learning_rate": 0.001,
+  "batch_size": 128,
+  "patience": 8,
+  "n_params": 2270794,
+  "epochs_run": 21,
+  "best_epoch": 13
+}

@@ -1,0 +1,9 @@
+{
+  "name": "4_tiny_cnn",
+  "learning_rate": 0.001,
+  "batch_size": 128,
+  "patience": 8,
+  "n_params": 5418,
+  "epochs_run": 632,
+  "best_epoch": 624
+}
