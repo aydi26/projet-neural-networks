@@ -16,9 +16,10 @@ Puis *Kernel → Restart & Run All*. Le détail (temps de calcul, GPU, reprise e
 plusieurs sessions, réglage de `FRACTION`) est expliqué dans la section
 « Comment exécuter ce notebook » en tête du notebook.
 
-Le notebook est versionné **sans sorties** : c'est l'exécution sur votre machine
-qui les produit. Les résultats commentés dans la dernière section correspondent à
-un entraînement CPU avec `FRACTION = 5` (environ 2 h).
+Le notebook est versionné **avec ses sorties** : exécution complète sous Python 3.14 /
+TensorFlow 2.22, sur CPU avec `FRACTION = 5` (environ 15 min sur un portable récent).
+Les résultats commentés dans la dernière section correspondent à cette exécution ; une
+nouvelle exécution peut donner des chiffres légèrement différents.
 
 ## Ce qui est produit
 
@@ -34,4 +35,4 @@ Le dossier `results/` est créé automatiquement et contient :
 | `confusion_matrix.png`, `good_examples.png`, `bad_examples.png` | analyse du meilleur modèle |
 
 `results/` n'est pas dans le `.gitignore` : à vous de décider si vous committez
-les artefacts (environ 10 Mo de modèles) pour le rendu.
+les artefacts (environ 15 Mo de modèles) pour le rendu.
